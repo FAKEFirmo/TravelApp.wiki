@@ -9,4 +9,5 @@
 ## Version 0.3.1
 * Not building due to Linux issues
 ## Version 0.3.2
-
+* Working, UI improved but not correct one (skeleton done)
+# Version 0.4
